@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Session - Online Tutoring Platform</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <h1 class="nav-logo">TutorHub</h1>
+        <div class="nav-menu">
+          <a href="#" class="nav-link" onclick="showHome()">Home</a>
+          <a href="#" class="nav-link" onclick="showLogin()" id="loginLink"
+            >Login</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            onclick="showRegister()"
+            id="registerLink"
+            >Sign Up</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            onclick="showDashboard()"
+            id="dashboardLink"
+            style="display: none"
+            >Dashboard</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            onclick="logout()"
+            id="logoutLink"
+            style="display: none"
+            >Logout</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <div class="booking-container">
+        <h2>Book a Session</h2>
+        <form id="bookingForm" class="booking-form">
+          <div class="form-group">
+            <label for="bookingTutor">Tutor</label>
+            <input type="text" id="bookingTutor" readonly />
+          </div>
+          <div class="form-group">
+            <label for="bookingSubject">Subject</label>
+            <input type="text" id="bookingSubject" required />
+          </div>
+          <div class="form-group">
+            <label for="bookingDate">Preferred Date</label>
+            <input type="date" id="bookingDate" required />
+          </div>
+          <div class="form-group">
+            <label for="bookingTime">Preferred Time</label>
+            <select id="bookingTime" required>
+              <option value="">Select a time</option>
+              <option value="9:00 AM">9:00 AM</option>
+              <option value="10:00 AM">10:00 AM</option>
+              <option value="11:00 AM">11:00 AM</option>
+              <option value="12:00 PM">12:00 PM</option>
+              <option value="1:00 PM">1:00 PM</option>
+              <option value="2:00 PM">2:00 PM</option>
+              <option value="3:00 PM">3:00 PM</option>
+              <option value="4:00 PM">4:00 PM</option>
+              <option value="5:00 PM">5:00 PM</option>
+              <option value="6:00 PM">6:00 PM</option>
+              <option value="7:00 PM">7:00 PM</option>
+              <option value="8:00 PM">8:00 PM</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="bookingNotes">Additional Notes (Optional)</label>
+            <textarea id="bookingNotes" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Book Session</button>
+        </form>
+      </div>
+    </main>
+
+    <div id="message" class="message"></div>
+
+    <script src="../script.js"></script>
+  </body>
+</html>

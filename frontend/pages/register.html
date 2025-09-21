@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - Online Tutoring Platform</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <h1 class="nav-logo">TutorHub</h1>
+        <div class="nav-menu">
+          <a href="#" class="nav-link" onclick="showHome()">Home</a>
+          <a href="#" class="nav-link" onclick="showLogin()" id="loginLink"
+            >Login</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            onclick="showRegister()"
+            id="registerLink"
+            >Sign Up</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            onclick="showDashboard()"
+            id="dashboardLink"
+            style="display: none"
+            >Dashboard</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            onclick="logout()"
+            id="logoutLink"
+            style="display: none"
+            >Logout</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <div class="auth-container">
+        <h2>Create Your Account</h2>
+        <form id="registerForm" class="auth-form">
+          <div class="form-group">
+            <label for="registerUsername">Username</label>
+            <input type="text" id="registerUsername" required />
+          </div>
+          <div class="form-group">
+            <label for="registerEmail">Email</label>
+            <input type="email" id="registerEmail" required />
+          </div>
+          <div class="form-group">
+            <label for="registerPassword">Password</label>
+            <input type="password" id="registerPassword" required />
+          </div>
+          <button type="submit" class="btn btn-primary">Sign Up</button>
+        </form>
+        <p>
+          Already have an account?
+          <a href="#" onclick="showLogin()">Login here</a>
+        </p>
+      </div>
+    </main>
+
+    <div id="message" class="message"></div>
+
+    <script src="../script.js"></script>
+  </body>
+</html>

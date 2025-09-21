@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Adunni Okafor",
+    "subject": "Mathematics",
+    "bio": "PhD in Mathematics with 10+ years of teaching experience. Specializes in calculus, algebra, and statistics.",
+    "availability": "Monday-Friday, 9 AM - 5 PM",
+    "rating": 4.9,
+    "experience": "10+ years",
+    "education": "PhD Mathematics, University of Lagos",
+    "specialties": ["Calculus", "Algebra", "Statistics", "Geometry"],
+    "image": "/public/IMG_20231231_095431_152.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Prof. Chinedu Okonkwo",
+    "subject": "Physics",
+    "bio": "Physics professor with expertise in quantum mechanics, thermodynamics, and classical mechanics.",
+    "availability": "Tuesday-Thursday, 2 PM - 8 PM",
+    "rating": 4.8,
+    "experience": "8+ years",
+    "education": "PhD Physics, Ahmadu Bello University",
+    "specialties": [
+      "Quantum Mechanics",
+      "Thermodynamics",
+      "Classical Mechanics",
+      "Electromagnetism"
+    ],
+    "image": "/public/IMG_20231211_225613_747.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Folake Adebayo",
+    "subject": "Chemistry",
+    "bio": "Chemistry expert specializing in organic chemistry, biochemistry, and analytical chemistry.",
+    "availability": "Monday, Wednesday, Friday, 10 AM - 6 PM",
+    "rating": 4.9,
+    "experience": "12+ years",
+    "education": "PhD Chemistry, University of Ibadan",
+    "specialties": [
+      "Organic Chemistry",
+      "Biochemistry",
+      "Analytical Chemistry",
+      "Physical Chemistry"
+    ],
+    "image": "/public/IMG_3307.JPG"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Emeka Nwosu",
+    "subject": "Biology",
+    "bio": "Biology professor with extensive knowledge in molecular biology, genetics, and ecology.",
+    "availability": "Tuesday-Thursday, 1 PM - 7 PM",
+    "rating": 4.7,
+    "experience": "9+ years",
+    "education": "PhD Biology, University of Nigeria, Nsukka",
+    "specialties": ["Molecular Biology", "Genetics", "Ecology", "Cell Biology"],
+    "image": "/public/IMG-20231007-WA0154.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Blessing Ogunleye",
+    "subject": "English Literature",
+    "bio": "English literature expert with passion for classic and modern literature, writing, and critical analysis.",
+    "availability": "Monday-Friday, 11 AM - 4 PM",
+    "rating": 4.8,
+    "experience": "7+ years",
+    "education": "PhD English Literature, Obafemi Awolowo University",
+    "specialties": [
+      "Classic Literature",
+      "Modern Literature",
+      "Creative Writing",
+      "Critical Analysis"
+    ],
+    "image": "/public/noel-eruotor.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Prof. Tunde Adeyemi",
+    "subject": "Computer Science",
+    "bio": "Computer science professor specializing in programming, algorithms, and software engineering.",
+    "availability": "Monday-Thursday, 6 PM - 10 PM",
+    "rating": 4.9,
+    "experience": "11+ years",
+    "education": "PhD Computer Science, Covenant University",
+    "specialties": [
+      "Programming",
+      "Algorithms",
+      "Data Structures",
+      "Software Engineering"
+    ],
+    "image": "/public/download.png"
+  }
+]

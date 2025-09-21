@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tutor Profile - Online Tutoring Platform</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <h1 class="nav-logo">TutorHub</h1>
+        <div class="nav-menu">
+          <a href="#" class="nav-link" onclick="showHome()">Home</a>
+          <a href="#" class="nav-link" onclick="showLogin()" id="loginLink"
+            >Login</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            onclick="showRegister()"
+            id="registerLink"
+            >Sign Up</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            onclick="showDashboard()"
+            id="dashboardLink"
+            style="display: none"
+            >Dashboard</a
+          >
+          <a
+            href="#"
+            class="nav-link"
+            onclick="logout()"
+            id="logoutLink"
+            style="display: none"
+            >Logout</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <div class="profile-container">
+        <button class="btn btn-secondary" onclick="showHome()">
+          ← Back to Home
+        </button>
+        <div id="tutorProfile" class="tutor-profile"></div>
+      </div>
+    </main>
+
+    <div id="message" class="message"></div>
+
+    <script src="../script.js"></script>
+  </body>
+</html>
